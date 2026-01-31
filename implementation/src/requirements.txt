@@ -8,3 +8,12 @@ spacy
 textblob
 nltk
 scipy
+geopy==2.3.0
+tensorflow
+cryptography
+matplotlib
+seaborn
+python-dateutil
+requests
+opencv-python
+pillow
